@@ -1,0 +1,51 @@
+dantopa@isotope:~/repos-isotope/github/jop/python/xlsx/projects/mie-redux$ cd /home/dantopa/repos-${HOSTNAME}/github/jop/python/xlsx/projects/mie-redux
+
+rm -fv sphere-d005-res03.xlsx
+
+export HOSTNAME
+time python3 MoM.py
+
+ls -lh sphere-d005-res03.xlsx
+unzip -tq sphere-d005-res03.xlsx
+removed 'sphere-d005-res03.xlsx'
+output file sphere-d005-res03.xlsx
+source file sphere-005-03
+adding sheet 3 MHz
+adding sheet 4 MHz
+adding sheet 5 MHz
+adding sheet 6 MHz
+adding sheet 7 MHz
+adding sheet 8 MHz
+adding sheet 9 MHz
+adding sheet 10 MHz
+adding sheet 11 MHz
+adding sheet 12 MHz
+adding sheet 13 MHz
+adding sheet 14 MHz
+adding sheet 15 MHz
+adding sheet 16 MHz
+adding sheet 17 MHz
+adding sheet 18 MHz
+adding sheet 19 MHz
+adding sheet 20 MHz
+adding sheet 21 MHz
+adding sheet 22 MHz
+adding sheet 23 MHz
+adding sheet 24 MHz
+adding sheet 25 MHz
+adding sheet 26 MHz
+adding sheet 27 MHz
+adding sheet 28 MHz
+adding sheet 29 MHz
+adding sheet 30 MHz
+
+ 2026-12-01 09:28:23.324576
+source: /home/dantopa/repos-isotope/github/jop/python/xlsx/projects/mie-redux/MoM.py
+python version 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+
+real	0m2.402s
+user	0m4.497s
+sys	0m0.194s
+-rw-rw-r-- 1 dantopa dantopa 269K Dec  1 09:28 sphere-d005-res03.xlsx
+No errors detected in compressed data of sphere-d005-res03.xlsx.
+
