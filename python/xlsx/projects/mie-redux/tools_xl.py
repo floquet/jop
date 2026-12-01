@@ -85,8 +85,8 @@ def xl_add_data_sheets( this_workbook, testObject ):
         # = STDEV( B5:B364 )
         s.write( "H4", '= AVERAGE( B5:B364)', number_format )
         s.write( "H5", '= AVERAGE( C5:C364)', number_format )
-        s.write( "J4", '= STDEV( B5:B364 )',  number_format )
-        s.write( "J5", '= STDEV( C5:C364 )',  number_format )
+        s.write( "J4", '= STDEVP( B5:B364 )',  number_format )
+        s.write( "J5", '= STDEVP( C5:C364 )',  number_format )
 
         # read in data file
         filename = './data/sphere-005-' + testObject.resolution + '-' + str( index + 2 ).zfill(2) + '.4112.dat.txt'
